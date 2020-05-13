@@ -1,0 +1,1 @@
+Welcome to the OpenOrbis-PS4-Toolchain wiki! This wiki provides additional documentation on all the tools and source code in the repository. This wiki will also be mirrored to /docs so that an easily accessible, offline copy is available. It will also mirrored on the OpenOrbis wiki under the toolchain section.
